@@ -1,8 +1,7 @@
-features:
-ssh agent
-multi os support
-need restart support
-rebooting after kernel upgrade
-live progress bar
-zero remote agents or dependencies 
-per host full logs
+## Features
+
+* **SSH Agent Support**
+* **Multi-OS Support**
+* **needrestart support**
+* **Automated Kernel Reboots**
+* **Live Progress Tracking**
